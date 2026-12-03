@@ -3,13 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Token Radar: pre-token protocols ranked by implied value</title>
-<!-- No network: the page reads data.js beside it, written by main.ts. -->
+<title>Token Radar — pre-token protocols ranked by implied value</title>
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<a class="skip" href="#board">Skip to the board</a>
-<main id="board" tabindex="-1" aria-busy="true"></main>
+<header>
+  <h1>Token Radar</h1>
+  <p id="summary">Pre-token protocols ranked by implied value: launch value × launch odds.</p>
+  <p id="integrity"></p>
+</header>
+<section id="controls">
+  <label>Search <input id="q" type="search" placeholder="protocol or category"></label>
+  <label>Verdict
+    <select id="verdict">
+      <option value="">All</option>
+      <option>Farm</option>
+      <option>Thin</option>
+      <option>Watch</option>
+    </select>
+  </label>
+  <label>Sort
+    <select id="sort">
+      <option value="implied">Implied value</option>
+      <option value="tvl">TVL</option>
+      <option value="odds">Launch odds</option>
+    </select>
+  </label>
+</section>
+<section>
+  <h2>Implied value vs TVL (log-log)</h2>
+  <svg id="scatter" class="scatter" width="900" height="420" role="img" aria-label="scatter plot"></svg>
+</section>
+<section>
+  <h2>Board</h2>
+  <p id="count"></p>
+  <table>
+    <thead>
+      <tr><th>#</th><th>Protocol</th><th>Category</th><th>TVL</th><th>Launch value</th><th>Odds</th><th>Implied value</th><th>Verdict</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</section>
+<dialog id="detail" class="detail"></dialog>
+<section id="model"></section>
 <script src="../data.js"></script>
 <script src="app.js"></script>
 </body>
