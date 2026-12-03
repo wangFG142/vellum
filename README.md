@@ -1,5 +1,11 @@
 # Token Radar — token-radar-01
 
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/wangFG142/vellum/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/wangFG142/vellum/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+Built for [token-radar-01 on make.fun](https://make.fun/bounty/token-radar-01).
+
 Pre-token protocols ranked by implied value: launch value times launch odds,
 both fitted from the sealed DefiLlama snapshot alone (2026-11-14, 758 protocols,
 watchlist 40, floor $50,000,000).
